@@ -1,0 +1,14 @@
+# Serveur API Web
+fastapi==0.109.2
+uvicorn==0.27.1
+python-multipart==0.0.9
+pydantic==2.6.1
+
+# Base de données
+PyMySQL==1.1.0
+
+# Communication Matérielle (Raspberry Pi)
+pyserial==3.5
+adafruit-circuitpython-neopixel==6.3.11
+rpi_ws281x==5.0.0
+adafruit-blinka==8.34.1
